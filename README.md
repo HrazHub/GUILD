@@ -1,4 +1,4 @@
-# GUILD
+# GUILD(discountinued)
 
 **Your Community. Your Space.**
 
